@@ -86,12 +86,12 @@ export function Header() {
       {/* Main bar */}
       {/* Solid background on purpose: backdrop-filter would make the header the containing block for the fixed mobile menu and search dialog. */}
       <header className="sticky top-0 z-50 border-b border-border bg-white">
-        <div className="container-site flex h-16 items-center gap-4 lg:h-[72px] lg:gap-6">
+        <div className="container-site flex h-16 items-center gap-4 lg:h-[72px] lg:gap-5 xl:gap-6">
           <Link href="/" className="shrink-0 rounded-sm" aria-label="GetStackVerdict home">
             <Logo />
           </Link>
 
-          <nav aria-label="Main" className="ml-2 hidden self-stretch lg:flex xl:ml-6">
+          <nav aria-label="Main" className="hidden self-stretch lg:flex xl:ml-6">
             <MegaMenu groups={groups} comparisons={comps} activePrefixes={categoryPaths} />
             <NavLink href="/compare">Compare</NavLink>
             <NavLink href="/guides">Guides</NavLink>
@@ -104,7 +104,7 @@ export function Header() {
           </nav>
 
           <div className="ml-auto flex items-center gap-2 sm:gap-3">
-            <div className="hidden md:block md:w-[300px] lg:w-[210px] xl:w-[264px]">
+            <div className="hidden md:block md:w-[300px] lg:w-[150px] xl:w-[264px]">
               <SearchPalette index={index} />
             </div>
             <span aria-hidden className="hidden h-6 w-px bg-border lg:block" />

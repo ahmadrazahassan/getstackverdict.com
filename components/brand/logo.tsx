@@ -1,7 +1,7 @@
 import { cn } from "@/lib/cn";
 
 /*
- * StackVerdict brand mark: "the Verdict V".
+ * GetStackVerdict brand mark: "the Verdict V".
  * Two flat-cut planes form a check (the verdict). The short arm (brand green) is laid
  * over the long arm (brand blue), and the keystone where they overlap is solid ink, so
  * the mark reads as stacked layers (the stack) as well as a check. Pure geometry on a
@@ -57,7 +57,7 @@ export function Logo({ onDark = false, size = "md", className }: { onDark?: bool
   return (
     <span className={cn("inline-flex items-center", s.gap, className)}>
       <LogoMark tone={onDark ? "onDark" : "color"} className={s.mark} />
-      <span className={cn("font-display leading-none font-semibold tracking-[-0.035em]", s.word, onDark ? "text-white" : "text-ink-900")}>StackVerdict</span>
+      <span className={cn("font-display leading-none font-semibold tracking-[-0.035em]", s.word, onDark ? "text-white" : "text-ink-900")}>GetStackVerdict</span>
     </span>
   );
 }
